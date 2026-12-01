@@ -1,5 +1,5 @@
 {% set name = "plothist" %}
-{% set version = "1.10.1" %}
+{% set version = "1.11.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/plothist-{{ version }}.tar.gz
-  sha256: 5668bbc95ebda11216dd0678428a11dacb6ebca62897c96ad68e50a7da286406
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/plothist-{{ version }}.tar.gz
+  sha256: cd7cce9aea4eb6aa1889313b9e3310e28796cce50e564b273ee9a3180dd5e926
 
 build:
   noarch: python
