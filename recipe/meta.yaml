@@ -1,6 +1,6 @@
 {% set name = "plothist" %}
 {% set version = "1.11.0" %}
-{% set python_min = "3.10" %}
+{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -23,12 +23,11 @@ requirements:
     - hatch-vcs
   run:
     - python >={{ python_min }}
-    - boost-histogram >=1.4.0,<1.5.dev0
+    - boost-histogram >=1.4.0
     - numpy >=1.14.5
-    - matplotlib-base >=3.10.8
+    - matplotlib-base >=3.11.2
     - pyyaml >=6.0.3
     - scipy >=1.6.0
-    - requests >=2.25.0
     - plothist_utils >=0.0.3
 
 test:
